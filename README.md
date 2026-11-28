@@ -152,7 +152,7 @@ Se agruparon los datos para analizar el comportamiento comercial por:
 ### 1. Clonar el repositorio
 
 ```bash
-git clone URL_DE_TU_REPOSITORIO
+git clone https://github.com/LuisECDelgado/sales-data-analysis-python.git
 ```
 
 ### 2. Entrar en la carpeta del proyecto
